@@ -56,7 +56,7 @@ OOMPolicy=continue
 WantedBy=multi-user.target
 ```
 
-5. Enable and start the service:
+6. Enable and start the service:
 
 ```
 systemctl daemon-reload
